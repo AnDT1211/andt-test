@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tâm An</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="manifest" href="manifest.json">
+</head>
+
+<body class="bg-light">
+
+    <div id="app" class="container mt-5 text-center">
+        <h1 class="mb-4 text-primary">Ahihi</h1>
+        <button id="myBtn" class="btn btn-success">Click me</button>
+    </div>
+
+    <script>
+        document.getElementById("myBtn").addEventListener("click", function () {
+            const newTab = window.open("newpage.html", "_blank");
+        });
+    </script>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('/service-worker.js')
+                    .then(registration => {
+                        console.log('Service Worker đã được đăng ký thành công:', registration);
+                    })
+                    .catch(error => {
+                        console.error('Đăng ký Service Worker thất bại:', error);
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>
