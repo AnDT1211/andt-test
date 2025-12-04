@@ -1,6 +1,6 @@
 {
-  "name": "Lời Yêu Thương",
-  "short_name": "Yêu Em",
+  "name": "testing",
+  "short_name": "test",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#ffffff",
