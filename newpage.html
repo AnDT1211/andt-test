@@ -12,16 +12,16 @@
 
     <div class="container mt-5 text-center">
         <h2 class="text-primary mb-4">New Tab</h2>
-        <button id="closeBtn" class="btn btn-danger btn-lg">Close</button>
+        <button id="closeBtn1" class="btn btn-danger btn-lg">Close 1</button>
+        <button id="closeBtn2" class="btn btn-danger btn-lg">Close 2</button>
     </div>
 
     <script>
-        document.getElementById("closeBtn").addEventListener("click", function () {
+        document.getElementById("closeBtn1").addEventListener("click", function () {
             window.close();
-
-            setTimeout(() => {
-                document.body.innerHTML = "<h3 class='mt-5 text-center text-muted'>Không thể đóng tab tự động, vui lòng đóng bằng tay.</h3>";
-            }, 300);
+        });
+        document.getElementById("closeBtn2").addEventListener("click", function () {
+            window.open("about:blank", "_self").close()
         });
     </script>
 
